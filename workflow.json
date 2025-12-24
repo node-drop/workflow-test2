@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "exportedAt": "2025-12-24T16:41:31.833Z",
+  "exportedAt": "2025-12-24T16:43:33.557Z",
   "exportedBy": "git-service",
   "workflow": {
     "title": "My Workflow",
@@ -38,8 +38,8 @@
           "continueOnFail": false
         },
         "position": {
-          "x": 569.9999999999999,
-          "y": -159.00000000000003
+          "x": 627.4999999999999,
+          "y": -105.25000000000003
         },
         "credentials": [],
         "disabled": false
@@ -146,5 +146,5 @@
       "workflowId": "c19b4716ead7813cacaf84a4e3002eac1"
     }
   },
-  "checksum": "73030758"
+  "checksum": "4b1e198"
 }
