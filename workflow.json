@@ -1,0 +1,150 @@
+{
+  "version": "1.0.0",
+  "exportedAt": "2025-12-24T16:41:31.833Z",
+  "exportedBy": "git-service",
+  "workflow": {
+    "title": "My Workflow",
+    "name": "My Workflow",
+    "description": null,
+    "category": null,
+    "tags": [],
+    "nodes": [
+      {
+        "id": "node-1766424248495",
+        "type": "manual-trigger",
+        "name": "Manual Trigger",
+        "parameters": {
+          "description": "",
+          "allowCustomData": false,
+          "defaultData": "{}",
+          "validateData": true,
+          "maxDataSize": 1048576
+        },
+        "position": {
+          "x": 245.99999999999994,
+          "y": -49.66666666666664
+        },
+        "credentials": [],
+        "disabled": false
+      },
+      {
+        "id": "node-1766424258446",
+        "type": "code",
+        "name": "Code",
+        "parameters": {
+          "language": "javascript",
+          "code": "return [\n  { id: 1, message: 'Hello from Code node!', timestamp: new Date().toISOString() },\n  { id: 2, message: 'Code execution successful', value: 42 },\n  { id: 3, message: 'Testing complete', success: true }\n];",
+          "timeout": 30000,
+          "continueOnFail": false
+        },
+        "position": {
+          "x": 569.9999999999999,
+          "y": -159.00000000000003
+        },
+        "credentials": [],
+        "disabled": false
+      },
+      {
+        "id": "node-1766429881111",
+        "type": "schedule-trigger",
+        "name": "Schedule Trigger",
+        "parameters": {
+          "scheduleMode": "simple",
+          "interval": "hour",
+          "cronExpression": "0 0 * * *",
+          "timezone": "UTC",
+          "timeOfDay": "00:00",
+          "dayOfWeek": "1",
+          "dayOfMonth": 1,
+          "weekdaysOnly": false,
+          "startDate": "",
+          "repeat": false,
+          "repeatInterval": "day",
+          "endDate": "",
+          "description": "",
+          "schedulePreview": ""
+        },
+        "position": {
+          "x": 76.10199653514024,
+          "y": 36.98698657671077
+        },
+        "credentials": [],
+        "disabled": false
+      },
+      {
+        "id": "node-1766429897563",
+        "type": "http-request",
+        "name": "HTTP Request",
+        "parameters": {
+          "method": "GET",
+          "url": "https://jsonplaceholder.typicode.com/todos/1",
+          "headers": {},
+          "body": "",
+          "timeout": 30000,
+          "followRedirects": true,
+          "maxRedirects": 5,
+          "authentication": "",
+          "responseFormat": "dataOnly"
+        },
+        "position": {
+          "x": 405.50174549878614,
+          "y": 64.26805321125033
+        },
+        "credentials": [],
+        "disabled": false
+      },
+      {
+        "id": "node-1766430102313",
+        "type": "delay",
+        "name": "Delay",
+        "parameters": {
+          "name": "Delay",
+          "timeUnit": "seconds",
+          "amount": 5,
+          "resumeOn": "afterDelay"
+        },
+        "position": {
+          "x": 388.3333333333332,
+          "y": -131.66666666666666
+        },
+        "credentials": [],
+        "disabled": false
+      }
+    ],
+    "connections": [
+      {
+        "id": "node-1766429881111-node-1766429897563-1766429897564",
+        "sourceNodeId": "node-1766429881111",
+        "sourceOutput": "main",
+        "targetNodeId": "node-1766429897563",
+        "targetInput": "main"
+      },
+      {
+        "id": "node-1766424248495-node-1766430102313-1766430102315",
+        "sourceNodeId": "node-1766424248495",
+        "sourceOutput": "main",
+        "targetNodeId": "node-1766430102313",
+        "targetInput": "main"
+      },
+      {
+        "id": "node-1766430102313-node-1766424258446-1766430102316",
+        "sourceNodeId": "node-1766430102313",
+        "sourceOutput": "main",
+        "targetNodeId": "node-1766424258446",
+        "targetInput": "main"
+      }
+    ],
+    "triggers": [],
+    "settings": {
+      "timezone": "UTC",
+      "saveExecutionProgress": true,
+      "saveDataErrorExecution": "all",
+      "saveDataSuccessExecution": "all",
+      "callerPolicy": "workflowsFromSameOwner"
+    },
+    "metadata": {
+      "workflowId": "c19b4716ead7813cacaf84a4e3002eac1"
+    }
+  },
+  "checksum": "73030758"
+}
